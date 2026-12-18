@@ -19,6 +19,20 @@ admissible-billiards/
 ├── sandbox/    # experimental scope rules kept outside core
 └── checks/     # deterministic unit checks and standalone proof notes
 ```
+## 🧸 Explain It Like I'm 5
+
+Imagine a magic pool table with a notebook glued to the side. Every time you tap a marble, the notebook writes down what happened in pen—nobody ever gets to erase a page.
+
+- 🎟️ **You get a handful of hop tickets:** Before a marble rolls, you hand it a small stack of tickets (like 5 hops). Each bounce uses 1 ticket. When the tickets run out, the marble stops right there and the notebook writes: *"Out of tickets!"*
+- 📏 **Whole steps only, no messy guessing:** Instead of guessing tiny blurry fractions, the table chops every tile into 65,536 tiny Lego clicks. If your friend plays the same shot on a different computer, the marble lands on the exact same click every single time.
+- 🥁 **Two drumbeats on the rails:** Whenever the marble crosses a line, it taps a drum:
+  - The **first drum** tells you whether the marble is on an even side (`0`) or an odd side (`1`).
+  - The **second drum** only taps `1` when the side just flipped from the step before, and taps `0` when it stayed the same.
+- 🚦 **Four simple notebook stickers:** Every turn only uses four stickers—**Link** (tie two ideas together), **Pick** (take one allowed hop), **Nope** (block a hop that breaks a rule and say why), and **Peek** (read the finished story).
+- 🎨 **The rulebook and the paint box live in different rooms:** One room decides which hops are allowed. Another room draws pretty lines, plays soft low hums (no bright flashes or shaky screen), reads updates out loud, and shows bumpy Braille dots. Changing the paint never changes the rules.
+- 🤖 **What this has to do with smart computers (neural networks):** A smart computer is a bit like a giant marble machine. Keeping a clean notebook lets you check which paths were allowed, reuse old notes when nothing earlier changed, and let a talking helper explain the game afterward without sneaking in to move the marbles.
+
+---
 
 ## 🧪 Practical Accessible Example (6-Tick Parity Shot)
 Suppose a player fires a linear shot with slope `sqrt(2)` stored in `Q16.16` as `alpha_hat = 92,682` (`S = 65,536`) and step budget `B = 5`. Each tick computes `q_k = floor(k * 92,682 / 65,536)` and raw parity `r_k = q_k mod 2`, while adjacent switch bits compute `d_k = (r_k - r_{k-1}) mod 2`:
