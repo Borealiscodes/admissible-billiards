@@ -1,0 +1,34 @@
+name: Verify Admissible Billiards
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  node-ledger-checks:
+    name: Node ${{ matrix.node-version }} (zero dependencies)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: ['20', '22']
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Run unit test suites
+        run: npm test
+
+      - name: Run full repository and receipt verification
+        run: node scripts/verify-repo.mjs
