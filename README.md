@@ -1,4 +1,4 @@
-# 🎱 Admissible Billiards
+# 🎱 Admissible Billiards (Under Construction 🏗)
 
 ## 🎯 Purpose
 Admissible Billiards turns append-only event logs, fixed-point bounces, and binary rail words into a playful teaching tool. Instead of guessing rounded floating-point angles, learners test which future paths stay legal under a fixed step budget.
