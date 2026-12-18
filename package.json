@@ -1,0 +1,19 @@
+{
+  "name": "admissible-billiards",
+  "version": "0.1.0",
+  "description": "Zero-float Q16.16 pedagogical billiards turning Spherepop event logs, Rote/Sturmian rail words, Lie commutators, and sheaf loops into inspectable admissible futures.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "exports": {
+    "./core/parity-shot": "./core/parity-shot.mjs",
+    "./core/dual-cue": "./core/dual-cue.mjs",
+    "./core/sheaf-loop": "./core/sheaf-loop.mjs",
+    "./views/accessible-readout": "./views/accessible-readout.mjs"
+  },
+  "scripts": {
+    "test": "node --test checks/*.test.mjs"
+  }
+}
