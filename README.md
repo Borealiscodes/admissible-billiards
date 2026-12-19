@@ -1,5 +1,15 @@
 # 🎱 Admissible Billiards (Abandoned)
 
+### 🪶 Meta Addendum: Author Dissent on *The Oregon Trail* (1971) 🐂
+
+The disclaimer below was drafted with an LLM, and the human maintainer explicitly dissents from lumping ***The Oregon Trail* (1971)** into a list of boring math games that lied on the box. That cheap joke is a textbook example of how LLMs collapse context to land a punchline.
+
+- 🏛️ **An epistemic and pedagogical titan:** *The Oregon Trail* is a masterpiece, not flashcards in a trench coat. It never bolted arithmetic quizzes onto a fake arcade wrapper—it turned coupled resource constraints (oxen, food, ammunition, clothing, weather, health, and river crossings) into lived decision-making under uncertainty.
+- ⚖️ **Consequence over drill:** Losing an axle or misjudging rations hits because the simulation enforces irreversible trade-offs across time. You feel variance, compounding scarcity, and risk management directly inside the state loop instead of answering `7 × 8` to unlock the next screen.
+- 🪞 **Why the LLM flattened it:** Asked for snappy examples of "boring math games," the model pattern-matched on school computer labs, rationing arithmetic, and the dysentery meme—projecting a rich multi-variable survival simulation onto a single 1D cliché (the exact observational collapse this repository and Flyxion's *Quadratic Invariants and Relational Distance* keep warning against).
+- 🎯 **The actual bar:** *Admissible Billiards* in its current CLI state falls short not because it resembles *The Oregon Trail*, but because it does not yet come close to earning that comparison. The 2D table roadmap exists to move from static receipts toward a system where constraints are felt through play.
+
+
 ## 🎱 Honest Disclaimer: Not Actually Pool (Yet) 🚧
 
 If you cloned this repo expecting chalk dust, bank shots, and sinking the eight-ball, put the cue stick down. Right now, *Admissible Billiards* is five Node terminal scripts printing integer arrays, `010011` bit strings, and polite `Refuse(BUDGET_EXCEEDED)` receipts while humming under `850 Hz`. 🔇
