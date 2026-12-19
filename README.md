@@ -1,4 +1,35 @@
-# 🎱 Admissible Billiards (Under Construction 🏗)
+# 🎱 Admissible Billiards (Abandoned)
+
+## 🎱 Honest Disclaimer: Not Actually Pool (Yet) 🚧
+
+If you cloned this repo expecting chalk dust, bank shots, and sinking the eight-ball, put the cue stick down. Right now, *Admissible Billiards* is five Node terminal scripts printing integer arrays, `010011` bit strings, and polite `Refuse(BUDGET_EXCEEDED)` receipts while humming under `850 Hz`. 🔇
+
+That puts it squarely inside a proud, deeply boring tradition of "math games" that lied on the box: 📦
+
+- 🚀 ***Math Blaster* (1983):** Promised deep-space laser combat; delivered timed `7 × 8` flashcards with a jetpack bolted on.
+- 👾 ***Number Munchers* (1986):** Framed as an arcade maze chase; actually made you dodge Troggs while sorting multiples of `6` on a green grid.
+- 🐂 ***The Oregon Trail* (1971):** Sold frontier survival adventure; mostly taught resource rationing, rounding grief, and losing an axle right before dying of dysentery.
+- 🧾 ***Admissible Billiards* (current branch):** Promises dynamical billiards and Spherepop Calculus; actually runs `BigInt` floor division, a `2×2` swap-and-scale matrix commutator, and three-room edge subtraction sealed with `SHA-256`.
+
+### 🛠️ What Is Actually Useful Here Today
+
+Underneath the pool-hall costume, the current codebase demonstrates a few concrete systems habits that transfer directly to auditing neural-network runtimes:
+
+- 📜 **Execution trace vs. model quality:** Keeping `Ledger 1` (`Bind`, `Pop`, `Refuse`, `Collapse`) separate from `Ledger 2` renderers mirrors separating a declared computation graph from tensor math. A valid `SHA-256` receipt proves rule conformance, never learned understanding.
+- 🚫 **Explicit causal refusals:** Recording blocked transitions as `Refuse` entries makes causal constraints inspectable instead of hiding them as silent zeros inside a matrix multiply.
+- 💾 **Prefix-hash KV-cache validity:** Append-only logs (`H_1 <= H_2`) capture when cached intermediate states stay valid across replay.
+- 🔢 **Bit-exact fixed-point thresholds:** Scaling by `Q16.16` (`1.0 === 65,536`) avoids borderline rounding drift across floating-point formats (`Float64` / `BFloat16`).
+- ♿ **Accessible, low-stimulation readouts:** Polite `role="status"` announcements, `<= 850 Hz` tones, zero strobe, zero camera shake, and 5-cell Unicode Braille bars (`U+2800`–`U+28FF`) sit cleanly in `Ledger 2` without altering a single hash.
+
+### 🧭 Where This Goes Next
+
+Finishing extra CLI receipt flags is not the goal. The next trajectory puts an actual, playable 2D HTML5 canvas table on top of `Ledger 2` while keeping `Q16.16` integer determinism and calm sensory defaults intact:
+
+1. 🪞 **Unfolded mirror room:** Aim real bank shots and toggle the reflected grid so a bouncing path snaps into one straight Euclidean line of identical length.
+2. 📐 **Equal-area cushion gauges:** Swap right-triangle displacement overlays between squares, semicircles, and irregular similar shapes (`s²` scaling) while the summed area balance stays locked.
+3. 🎯 **Live comparison lenses:** Score every shot side by side under Euclidean distance (power + aim), cosine similarity (aim only), and Jaccard distance across bumper/pocket sets visited, with raw wall crossings, `r_k` parity, and `d_k` switch bits updating as the ball rolls.
+4. 🌌 **Hyperbolic bonus table:** Flip the quadratic signature (`cosh² η − sinh² η = 1`) so light-cone boundaries replace circular bank angles and players feel how changing one sign alters which pockets can be reached at all.
+
 
 ## 🎯 Purpose
 Admissible Billiards turns append-only event logs, fixed-point bounces, and binary rail words into a playful teaching tool. Instead of guessing rounded floating-point angles, learners test which future paths stay legal under a fixed step budget.
